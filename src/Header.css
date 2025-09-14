@@ -1,0 +1,160 @@
+/* ✅ Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ✅ Header */
+.header {
+  background: linear-gradient(90deg, #2e7d32, #8bc34a);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  height: 70px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ✅ Logo */
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #ffeb3b;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+/* ✅ Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+/* ✅ Right Section (Search + Buttons) */
+.header .flex {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search Box */
+.header input {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  color: #333;
+  background: #fff;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header input:focus {
+  box-shadow: 0 0 5px #ffeb3b;
+}
+
+/* Buttons (Login & Signup) */
+.header button {
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Login Button */
+.header button:nth-child(2) {
+  background-color: #ffeb3b;
+  color: #222;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+.header button:nth-child(2):hover {
+  background-color: #fdd835;
+  transform: translateY(-2px);
+}
+
+/* Signup Button */
+.header button:nth-child(3) {
+  background-color: #fff;
+  color: #2e7d32;
+  border: 2px solid #ffeb3b;
+}
+.header button:nth-child(3):hover {
+  background-color: #ffeb3b;
+  color: #222;
+  transform: translateY(-2px);
+}
+
+/* ✅ Cart Badge */
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #ffeb3b;
+  color: #222;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 4px 7px;
+  border-radius: 50%;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* ✅ Responsive */
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .header .flex {
+    margin-top: 8px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .header input {
+    flex: 1;
+    max-width: 180px;
+  }
+}

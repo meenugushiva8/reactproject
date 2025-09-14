@@ -1,0 +1,277 @@
+/* ✅ Home.css */
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------------- Hero Section ---------------- */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.order-btn {
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  background: #ff5722;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background: #e64a19;
+  transform: scale(1.05);
+}
+
+/* ---------------- Food Icons Carousel ---------------- */
+.icons-carousel {
+  overflow: hidden;
+  padding: 40px 0;
+  background: #fff;
+}
+
+.icons-track {
+  display: flex;
+  gap: 20px;
+  animation: scroll 30s linear infinite;
+}
+
+.icon-card {
+  min-width: 120px;
+  text-align: center;
+}
+
+.icon-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff5722;
+}
+
+.icon-card p {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #444;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ---------------- Today’s Specials ---------------- */
+.specials {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.specials h2 {
+  margin-bottom: 30px;
+}
+
+.specials-carousel {
+  overflow: hidden;
+}
+
+.specials-track {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.special-card {
+  width: 220px;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.special-card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.special-card h4 {
+  margin-top: 10px;
+  color: #444;
+}
+
+.special-card:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- Our Promises ---------------- */
+.promises {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.promises-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.promise-card {
+  background: #ffcc80;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #4e342e;
+  transition: 0.3s;
+}
+
+.promise-card:hover {
+  background: #ffb74d;
+  transform: translateY(-5px);
+}
+
+/* ---------------- Popular Menu ---------------- */
+.popular {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.popular-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.popular .card {
+  width: 220px;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.popular .card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.popular .card h3 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.popular .card p {
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.popular .card:hover {
+  transform: translateY(-5px);
+}
+
+.explore-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  background: #ff5722;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #e64a19;
+}
+
+/* ---------------- Customer Reviews ---------------- */
+.reviews {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.reviews .card {
+  width: 260px;
+  padding: 20px;
+  background: #f1f8e9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.reviews .card:hover {
+  transform: scale(1.05);
+}
+
+.reviews .card p {
+  font-style: italic;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.reviews .card h4 {
+  text-align: right;
+  color: #2e7d32;
+}
